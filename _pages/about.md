@@ -20,7 +20,7 @@ Email: zheng[at]ist[dot]osaka-u[dot]ac[dot]jp
 
 News
 ======
-+ LLMPipe: Our paper "LLMPipe: Cost-Aware LLM Advising for RL-Based Data-Preparation Pipeline Search" has been accepted to the **SIGKDD 2027 Research Track**. Preprint to appear.
++ LLMPipe: Our paper "LLMPipe: Cost-Aware LLM Advising for RL-Based Data-Preparation Pipeline Search" has been accepted to the **SIGKDD 2027 Research Track**. A preprint will be available soon.
 + [Automated Enrichment Analysis with GraphRAG](https://arxiv.org/pdf/2610.30710): Our paper has been accepted as a **Short Paper at IEEE BIBM 2026**.
 + [ShapleyLaw](https://arxiv.org/pdf/2603.17945): We proposed a game-theoretic multilingual scaling law that captures cross-lingual transfer and optimizes language mixture ratios. This work has been accepted for **EMNLP 2026 Main** Conference.
 + [Spatial Lexical Bias in MLLMs](https://arxiv.org/pdf/2606.01914): We identified spatial lexical bias in multimodal large language model spatial reasoning and proposed a lightweight method to mitigate it. This work has been accepted for **EMNLP 2026 Main** Conference.
