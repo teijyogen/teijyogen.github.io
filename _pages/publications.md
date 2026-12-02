@@ -13,6 +13,14 @@ redirect_from:
 
 <h2>Publications</h2>
 
++ LLMPipe: Cost-Aware LLM Advising for RL-Based Data-Preparation Pipeline Search.
+  + Jing Chang, Jinbin Huang, Chang Liu, __Shuyuan Zheng__, Jianbin Qin
+  + **SIGKDD 2027 (Research Track)**
+  + Preprint to appear.
++ Automated Enrichment Analysis with GraphRAG: Efficient Multi-Database ORA Extraction and Biological Interpretation.
+  + Guangcan Li, __Shuyuan Zheng__, Jiayao Liu, Shigeto Seno, Makoto Onizuka
+  + **IEEE BIBM 2026 (Short Paper)**
+  + [[Paper](https://arxiv.org/pdf/2610.30710)]
 + ShapleyLaw: A Game-Theoretic Approach to Multilingual Scaling Laws.
   + Xuyang Cao\*, Qianying Liu\*, Chuan Xiao, Yusuke Oda, Jiayi Wang, Pontus Stenetorp, Daisuke Kawahara, Makoto Onizuka, Sadao Kurohashi, __Shuyuan Zheng__#
   + **EMNLP 2026 (Main)**
