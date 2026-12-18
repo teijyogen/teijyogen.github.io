@@ -13,6 +13,10 @@ redirect_from:
 
 <h2>Publications</h2>
 
++ OPTS-TTPO: Enhancing Finite-Sample Policy-Gradient Learning with Tree Search.
+  + Junyu Lu\*, Shichao Weng\*, Zhiqiang Wang, Haojie Luo, Jingfan Zhang, Yuhua Zhou, Cheng Du, Yuzhuo Zhang, Xi Li, Jinwei Du, Tiancheng Feng, Chuan Xiao, __Shuyuan Zheng__#
+  + **ICLR 2027**
+  + [[Paper](https://arxiv.org/pdf/2609.40035)]
 + LLMPipe: Cost-Aware LLM Advising for RL-Based Data-Preparation Pipeline Search.
   + Jing Chang, Jinbin Huang, Chang Liu, __Shuyuan Zheng__, Jianbin Qin
   + **SIGKDD 2027 (Research Track)**
